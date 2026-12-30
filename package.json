@@ -1,0 +1,18 @@
+{
+  "name": "tensorpass-aiconnect-nepali-guard",
+  "version": "1.0.0",
+  "description": "Nepali (Devanagari and Roman) prompt-injection guard patterns for TensorPass AI Connect question guard",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "benchmark": "node src/benchmark.js"
+  },
+  "keywords": [],
+  "author": "Rakhee Pandey",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.30"
+  },
+  "type": "module"
+}
